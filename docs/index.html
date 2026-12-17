@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SSK SubTR</title>
+<meta name="claude:search" content="SSK SubTR için indirme ve kullanım sitesi: oyunlardaki İngilizce altyazıları gerçek zamanlı Türkçeye çeviren Windows programı. Ziyaretçi programı indirir, kurulum ve kullanım adımlarını, çeviri seçeneklerini ve sık sorulan soruları okur. Koyu mor-mavi neon temalı bir ürün tanıtım (landing) sayfası.">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="description" content="SSK SubTR: oyunlardaki İngilizce altyazıları anında Türkçeye çeviren ücretsiz Windows programı. İndir, kur, oyununu Türkçe altyazıyla oyna.">
+<meta property="og:title" content="SSK SubTR – Oyun altyazıları, anında Türkçe">
+<meta property="og:description" content="Ekrandaki İngilizce altyazıyı okur, Türkçesini hemen altında gösterir. Ücretsiz, Windows 10/11.">
+<meta property="og:image" content="https://sametkahveci24-debug.github.io/ssk-subtr/og.jpg">
+<meta property="og:url" content="https://sametkahveci24-debug.github.io/ssk-subtr/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,700;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0819;--bg2:#120d26;--panel:#18122f;--line:#2b2350;--ink:#eeeaff;--mut:#a9a1cc;--pur:#9b5cff;--pur2:#b685ff;--cy:#3cc8ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Exo 2",Inter,sans-serif;font-style:italic;font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,42px);margin-bottom:14px}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 12px}
+a{color:var(--cy)}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.lead{color:var(--mut);font-size:17px;max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:700;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--panel);cursor:pointer;font-size:16px}
+.btn.main{background:var(--pur);border-color:var(--pur);color:#fff}
+.btn.main:hover{background:var(--pur2)}
+.btn:focus-visible{outline:3px solid var(--cy);outline-offset:2px}
+.btn[aria-disabled=true]{opacity:.65;cursor:default}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(11,8,25,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+nav .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:italic 800 20px "Exo 2",sans-serif}
+nav .brand img{width:38px;height:38px}
+nav .links{display:flex;gap:16px;margin-left:auto;flex-wrap:wrap}
+nav .links a{color:var(--mut);text-decoration:none;font-weight:600;font-size:15px}
+nav .links a:hover{color:var(--ink)}
+@media(max-width:720px){nav .links{display:none}nav .btn{margin-left:auto}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#ust"><img src="logo.png" alt="SSK SubTR logosu">SSK SubTR</a>
+    <div class="links"><a href="#ozellikler">Özellikler</a><a href="#kurulum">Kurulum</a><a href="#kullanim">Kullanım</a><a href="#secenekler">Çeviri seçenekleri</a><a href="#sss">SSS</a></div>
+    <a class="btn main dl" href="#indir">İndir</a>
+  </div>
+</nav>
+
+<style>
+.hero{background:radial-gradient(1200px 500px at 80% -10%,#2a1660 0%,transparent 60%),var(--bg);padding-top:clamp(28px,5vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,58px)}
+.hero h1 span{color:var(--cy)}
+.hero .lead{margin:18px 0 24px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.hero .meta{margin-top:14px;color:var(--mut);font-size:14px}
+.scene{position:relative;aspect-ratio:16/10;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(80,40,200,.35);background:linear-gradient(180deg,#f4c58f 0%,#e9906a 38%,#6b3f63 62%,#231a33 100%)}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.scene .en{position:absolute;left:50%;bottom:24%;transform:translateX(-50%);width:84%;text-align:center;background:rgba(0,0,0,.55);padding:6px 12px;border-radius:4px;font:clamp(11px,1.5vw,15px)/1.35 Georgia,serif;color:#f4f1ea}
+.scene .tr{position:absolute;left:50%;bottom:7%;transform:translateX(-50%);width:80%;text-align:center;background:rgba(10,6,24,.72);padding:8px 14px;border-radius:10px;font:600 clamp(13px,1.9vw,19px)/1.3 Inter,sans-serif;color:#fff;text-shadow:0 0 2px #000,0 0 2px #000;border:1px solid rgba(155,92,255,.6)}
+.scene .tag{position:absolute;top:12px;left:12px;background:rgba(11,8,25,.75);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--mut)}
+.scene .tag b{color:#3ddc84}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero" id="ust">
+  <div class="wrap">
+    <div>
+      <h1>Oyun altyazıları,<br><span>anında Türkçe.</span></h1>
+      <p class="lead">SSK SubTR ekrandaki İngilizce altyazıyı okur ve Türkçesini altyazının hemen altında gösterir. Çeviri bilgisayarında yapılır; internet ya da üyelik gerekmez.</p>
+      <div class="row">
+        <a class="btn main dl" href="#indir">Windows için indir</a>
+        <a class="btn" href="#kullanim">Nasıl kullanılır?</a>
+      </div>
+      <p class="meta">Sürüm 1.4 · Windows 10/11 (64 bit) · ücretsiz</p>
+    </div>
+    <div class="scene" role="img" aria-label="Oyun sahnesinde İngilizce altyazının altında Türkçe çevirinin gösterildiği örnek görünüm">
+      <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <circle cx="600" cy="150" r="58" fill="#fff3d6" opacity=".9"/>
+        <path d="M0 270 L120 200 L210 250 L330 170 L450 240 L560 190 L680 250 L800 210 L800 500 L0 500Z" fill="#8a4f6a" opacity=".55"/>
+        <path d="M0 320 L90 280 L200 315 L310 265 L420 310 L540 270 L660 318 L800 285 L800 500 L0 500Z" fill="#4a2c52"/>
+        <g fill="#1d1428">
+          <path d="M0 500 L0 360 Q120 330 240 370 T480 360 T800 350 L800 500Z"/>
+          <path d="M70 372 l14-62 14 62z M110 368 l18-84 18 84z M690 356 l16-70 16 70z M735 352 l12-52 12 52z"/>
+        </g>
+        <g>
+          <ellipse cx="400" cy="452" rx="70" ry="10" fill="#120c1c" opacity=".7"/>
+          <path d="M352 445 q4-58 48-66 q44 8 48 66z" fill="#2a1d31"/>
+          <path d="M378 382 q22-20 44 0 l-4 22 h-36z" fill="#3a2a3c"/>
+          <circle cx="400" cy="362" r="17" fill="#3c2b33"/>
+          <path d="M378 355 q22-22 44 0 q-22-6-44 0z" fill="#1a1218"/>
+          <path d="M366 352 h68 v6 h-68z" fill="#1a1218"/>
+        </g>
+      </svg>
+      <span class="tag"><b>●</b> Çeviri etkin · 78 ms</span>
+      <div class="en">I don't know, but I see tracks heading in this direction. I say we follow them.</div>
+      <div class="tr">Bilmiyorum ama bu yöne giden izler görüyorum. Bence onları takip edelim.</div>
+    </div>
+  </div>
+</header>
+
+<style>
+.feat{background:var(--bg2);border-block:1px solid var(--line)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--mut);margin:0}
+.card .k{font:italic 800 34px "Exo 2",sans-serif;color:var(--cy);display:block;margin-bottom:4px}
+@media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band feat" id="ozellikler">
+  <div class="wrap">
+    <h2>Neler yapıyor?</h2>
+    <p class="lead">Oyunu, filmi ya da videoyu değiştirmeden çalışır: sadece altyazının göründüğü şeridi seçersin.</p>
+    <div class="grid3">
+      <div class="card"><span class="k">~70 ms</span><h3>Bekletmeden çevirir</h3><p>Metin okuma ekran kartında, çeviri bilgisayarında yapılır. Sunucuya gidip gelme olmadığı için altyazı ekrana düştükten hemen sonra Türkçesi görünür.</p></div>
+      <div class="card"><span class="k">0 ₺</span><h3>Ücretsiz akıllı model</h3><p>Anahtarı olmayanlar için Google'ın çeviri modeli TranslateGemma, Ollama ile kendi ekran kartında çalışır. Önceki altyazıları dikkate alarak daha doğal Türkçe yazar.</p></div>
+      <div class="card"><span class="k">+</span><h3>İstersen DeepSeek ya da DeepL</h3><p>Kendi API anahtarını eklersen önce hızlı çeviri görünür, daha doğal olan çeviri yaklaşık bir saniye sonra onun yerine geçer.</p></div>
+      <div class="card"><h3>Tutarlı çeviri</h3><p>Bölünmüş cümleleri birleştirir, Arthur ya da Saint Denis gibi isimleri öğrenir ve her oyun için ayrı bir çeviri hafızası tutar. Aynı satır hep aynı çevrilir.</p></div>
+      <div class="card"><h3>Titremeyen altyazı</h3><p>Çeviri katmanı altyazının üstüne binmez, tek bir hatalı okuma ekrandaki altyazıyı değiştiremez. Altyazı kaybolunca çeviri de kaybolur.</p></div>
+      <div class="card"><h3>Yayıncı dostu</h3><p>Katman OBS'te "SSK SubTR Katmanı" adıyla ayrı pencere olarak eklenebilir. F9 ile oyunun içinden başlatıp durdurursun.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.shots .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 16px}
+.shots .tabs button{min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--mut);font:600 15px Inter,sans-serif;cursor:pointer}
+.shots .tabs button[aria-selected=true]{background:var(--pur);border-color:var(--pur);color:#fff}
+.shots .tabs button:focus-visible{outline:3px solid var(--cy);outline-offset:2px}
+.shots figure{margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel)}
+.shots img{display:block;width:100%;height:auto}
+.shots figcaption{padding:12px 16px;color:var(--mut);font-size:15px;border-top:1px solid var(--line)}
+</style>
+<section class="band shots" id="ekran">
+  <div class="wrap">
+    <h2>Programın içi</h2>
+    <p class="lead">Üç sekme: Çeviri, Altyazı ve Ayarlar. Ekran görüntülerindeki altyazılar örnektir.</p>
+    <div class="tabs" role="tablist" aria-label="Ekran görüntüleri">
+      <button role="tab" id="t0" aria-selected="true" data-i="0">Çeviri</button>
+      <button role="tab" id="t1" aria-selected="false" data-i="1">Altyazı görünümü</button>
+      <button role="tab" id="t2" aria-selected="false" data-i="2">Çeviri sağlayıcısı</button>
+    </div>
+    <figure>
+      <img id="shot" src="app-ceviri.jpg" width="1180" height="760" alt="SSK SubTR Çeviri sekmesi: kaynak ve canlı çeviri, altyazı alanı ve etkinlik listesi">
+      <figcaption id="cap">Çeviri sekmesi: altyazı alanını seçersin, canlı çeviriyi, gecikmeyi ve yapılanları buradan izlersin.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px;counter-reset:s}
+.step{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 20px 20px 68px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:36px;height:36px;border-radius:50%;background:var(--pur);color:#fff;display:grid;place-items:center;font:italic 800 18px "Exo 2",sans-serif}
+.step h3{margin-bottom:6px}
+.step p{color:var(--mut);margin:0}
+.step b{color:var(--ink)}
+.note{margin-top:18px;background:rgba(60,200,255,.08);border:1px solid rgba(60,200,255,.35);border-radius:14px;padding:14px 18px;color:var(--ink)}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band feat" id="kurulum">
+  <div class="wrap">
+    <h2>Kurulum</h2>
+    <p class="lead">Yönetici izni istemez, sadece senin kullanıcı hesabına kurulur.</p>
+    <div class="steps">
+      <div class="step"><h3>Kurulum dosyasını indir</h3><p><a class="dl" href="#indir"><b>SSKSubTR-Setup.exe</b></a> dosyasını indir (yaklaşık 138 MB).</p></div>
+      <div class="step"><h3>Windows uyarısını geç</h3><p>Program imzasız olduğu için "Windows bilgisayarınızı korudu" uyarısı çıkabilir. <b>Ek bilgi</b> → <b>Yine de çalıştır</b>'a bas.</p></div>
+      <div class="step"><h3>Sihirbazı izle</h3><p>Dil, paket, kurulum yeri ve özet adımlarından geç. İstersen masaüstü kısayolu oluştur, <b>Kur</b>'a bas.</p></div>
+      <div class="step"><h3>İlk açılışta bekle</h3><p>Çeviri modeli bir kez iner (yaklaşık 1 GB) ve bir iki dakikada hazırlanır. Etkinlik listesinde "Çeviri modeli hazır" yazınca kullanıma hazırsın.</p></div>
+    </div>
+    <p class="note">Eski "Anlık Altyazı" sürümü kuruluysa kurulum onu kendiliğinden kaldırır; ayarların, indirilmiş model ve çeviri hafızası korunur.</p>
+  </div>
+</section>
+
+<section class="band" id="kullanim">
+  <div class="wrap">
+    <h2>Nasıl kullanılır?</h2>
+    <p class="lead">Beş adımda oyun içi Türkçe altyazı.</p>
+    <div class="steps">
+      <div class="step"><h3>Ekranı ya da oyunu seç</h3><p>Çeviri sekmesinde <b>Monitör</b> ya da <b>Pencere</b>'yi seç. Pencere modunda oyunlar, simge durumunda olsalar bile exe adıyla listelenir.</p></div>
+      <div class="step"><h3>Altyazı alanını çerçevele</h3><p><b>Ekrandan alan seç</b>'e bas ve sadece altyazının çıktığı şeridi fareyle seç. Dar alan daha hızlı ve daha doğru okur; 80–120 px yükseklik genelde yeter.</p></div>
+      <div class="step"><h3>Başlat</h3><p><b>Başlat</b>'a ya da oyunun içindeyken <b>F9</b>'a bas. Türkçe çeviri altyazının hemen altında görünür.</p></div>
+      <div class="step"><h3>Görünümü ayarla</h3><p>Altyazı sekmesinden yazı tipini, boyutunu, rengini ve arka planı değiştir. <b>Konumlandır</b> ile katmanı istediğin yere sürükle.</p></div>
+      <div class="step"><h3>Çeviri kalitesini seç</h3><p>Ayarlar → Sağlayıcı'dan ücretsiz <b>Akıllı model</b>'i aç ya da DeepSeek/DeepL anahtarını ekle. Bir sonraki bölümde farkları var.</p></div>
+      <div class="step"><h3>Hızı ince ayarla</h3><p>Ayarlar → Gelişmiş'te hız profili (Çok hızlı, Dengeli, Kararlı), yakalama hızı ve özel terimler (ör. "CJ = Carl") bulunur.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.opts{background:var(--bg2);border-block:1px solid var(--line)}
+.scroll{overflow-x:auto;margin-top:24px;border:1px solid var(--line);border-radius:16px}
+table{width:100%;border-collapse:collapse;background:var(--panel);font-size:15px}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;color:var(--mut);font-size:14px}
+tr:last-child td{border-bottom:0}
+td b{color:var(--ink)}
+td .on{color:var(--cy);font-weight:600}
+.stack td{color:var(--mut)}
+@media(max-width:700px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:8.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-7.5em;color:var(--ink);font-weight:600}}
+.ollama{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+@media(max-width:760px){.ollama{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band opts" id="secenekler">
+  <div class="wrap">
+    <h2>Çeviri seçenekleri</h2>
+    <p class="lead">Hepsinde önce hızlı yerel çeviri anında görünür; seçtiğin "iyileştirme" gelince onun yerine geçer.</p>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Seçenek</th><th>Ücret</th><th>İnternet</th><th>Gerekenler</th><th>Ne zaman?</th></tr></thead>
+        <tbody>
+          <tr><td><b>Yerel model</b></td><td>Ücretsiz</td><td>Hayır</td><td>Hiçbir şey (otomatik iner)</td><td>En hızlı; her bilgisayarda çalışır.</td></tr>
+          <tr><td><b>Yerel + Akıllı model</b></td><td>Ücretsiz</td><td>Hayır</td><td>Ollama, 6 GB+ ekran kartı belleği</td><td><span class="on">Anahtarı olmayanlar için önerilen.</span></td></tr>
+          <tr><td><b>Yerel + DeepSeek</b></td><td>Kullandıkça, çok düşük</td><td>Evet</td><td>DeepSeek API anahtarı</td><td>En doğal, konuşma diline yakın Türkçe.</td></tr>
+          <tr><td><b>Yerel + DeepL</b></td><td>Aylık 500 bin karaktere kadar ücretsiz</td><td>Evet</td><td>DeepL API anahtarı</td><td>Düzgün, standart Türkçe.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 style="margin-top:34px">Ücretsiz akıllı modeli açmak</h3>
+    <div class="ollama">
+      <div class="card"><h3>Ollama'yı kur</h3><p>Ayarlar → Sağlayıcı'daki <b>1. Ollama'yı indir</b> düğmesi resmi siteyi açar. Kurup açık bırak.</p></div>
+      <div class="card"><h3>Modeli indir</h3><p><b>2. Modeli indir</b>'e bas. Program ekran kartına göre seçer: 12 GB ve üstünde 12B (~8 GB), daha azında 4B (~3 GB).</p></div>
+      <div class="card"><h3>Test et</h3><p><b>Test et</b>'e bas; çeviri ve süresi Etkinlik listesinde görünür. Sağlayıcı "Yerel + Akıllı model" olur.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.req{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+.req .card .k{font-size:22px}
+@media(max-width:900px){.req{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.req{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="gereksinimler">
+  <div class="wrap">
+    <h2>Sistem gereksinimleri</h2>
+    <div class="req">
+      <div class="card"><span class="k">Windows 10 / 11</span><p>64 bit</p></div>
+      <div class="card"><span class="k">~2 GB disk</span><p>Program yaklaşık 510 MB, çeviri modeli yaklaşık 1 GB.</p></div>
+      <div class="card"><span class="k">DirectX 12</span><p>NVIDIA, AMD ya da Intel ekran kartı; metin okuma için kullanılır.</p></div>
+      <div class="card"><span class="k">İnternet</span><p>Sadece ilk açılışta model indirmek için (DeepSeek/DeepL hariç).</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.dlband{background:radial-gradient(900px 400px at 20% 120%,#2a1660 0%,transparent 60%),var(--bg2);border-block:1px solid var(--line)}
+.dlband .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center}
+.dlband img{width:clamp(120px,16vw,180px);height:auto}
+.dlband .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+#dlnote{color:var(--mut);font-size:14px;margin-top:12px}
+@media(max-width:640px){.dlband .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dlband" id="indir">
+  <div class="wrap">
+    <img src="logo.png" alt="SSK SubTR logosu" width="180" height="180">
+    <div>
+      <h2>SSK SubTR'yi indir</h2>
+      <p class="lead">Sürüm 1.4 · Windows 10/11 · SSKSubTR-Setup.exe · yaklaşık 138 MB</p>
+      <div class="row"><a class="btn main" id="dlbtn" href="#indir">Windows için indir</a><a class="btn" href="#kurulum">Kurulum adımları</a></div>
+      <p id="dlnote"></p>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-top:12px}
+.faq summary{cursor:pointer;padding:16px 18px;font-weight:600;min-height:44px;list-style-position:inside}
+.faq summary:focus-visible{outline:3px solid var(--cy);outline-offset:2px;border-radius:14px}
+.faq details p{padding:0 18px 16px;color:var(--mut);margin:0}
+.faq code{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:14px;color:var(--ink)}
+</style>
+<section class="band faq" id="sss">
+  <div class="wrap" style="max-width:860px">
+    <h2>Sık sorulan sorular</h2>
+    <details><summary>Oyunum "Pencere" listesinde görünmüyor.</summary><p>Oyunu açık tut ve listedeki <b>Yenile</b>'ye bas; liste açıldığında da kendini yeniler. Tam ekran oyunlar Alt+Tab ile simge durumuna geçse de listelenir. Yakalama sorun çıkarırsa oyunu "Kenarlıksız pencere" (Borderless) modunda çalıştır.</p></details>
+    <details><summary>Çeviri titriyor ya da yanlış çıkıyor.</summary><p>Alanı sadece altyazı şeridini kapsayacak kadar dar seç (seçim ekranı 200 px'i geçince turuncu uyarı verir). Katman altyazının üstüne binmez; elle sürüklediysen otomatik olarak altına ya da üstüne kayar. Daha doğal çeviri için akıllı modeli ya da DeepSeek'i aç.</p></details>
+    <details><summary>Türkçe altyazı yayında (OBS) görünmüyor.</summary><p>OBS'e Pencere Yakalama ekle, pencere olarak <b>SSK SubTR Katmanı</b>'nı seç, yöntem "Windows 10 (1903 ve üstü)". Altyazı → "Ekran yakalamadan gizle" açıksa OBS de katmanı göremez; kapat.</p></details>
+    <details><summary>"Ekran kartında çeviri desteklenmedi" ne demek?</summary><p>Bir hata değil. Yerel çeviri ekran kartı yerine işlemcide yapılır; kısa altyazı satırlarında yaklaşık 70 ms sürdüğü için fark hissedilmez. Metin okuma yine ekran kartındadır.</p></details>
+    <details><summary>Bir sorun olursa nereye bakmalıyım?</summary><p>Program her şeyi saatiyle birlikte <code>%LOCALAPPDATA%\AnlikAltyazi\kayit.txt</code> dosyasına yazar: altyazılar, çeviriler, gecikmeler ve dakikalık istatistikler. Bu dosyayı paylaşman sorunu bulmayı kolaylaştırır.</p></details>
+    <details><summary>Nasıl kaldırırım?</summary><p>Başlat menüsündeki <b>SSK SubTR Kaldır</b> ya da Ayarlar → Uygulamalar. Kaldırırken indirilen model, ayarlar ve çeviri hafızasının da silinip silinmeyeceği sorulur.</p></details>
+    <details><summary>Ekranım bir yere gönderiliyor mu?</summary><p>Hayır. Ekran görüntüsü bilgisayarından çıkmaz. Yerel model ve akıllı model internete hiçbir şey göndermez; DeepSeek ya da DeepL seçersen yalnızca altyazının metni o servise gider.</p></details>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);color:var(--mut);font-size:14px}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between;align-items:flex-start}
+footer .brand{display:flex;gap:10px;align-items:center;color:var(--ink);font:italic 800 18px "Exo 2",sans-serif}
+footer .brand img{width:32px;height:32px}
+footer p{margin:0;max-width:70ch}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="brand"><img src="logo.png" alt="">SSK SubTR 1.4</div>
+    <p>Kullanılan açık modeller ve kütüphaneler: OPUS-MT İngilizce→Türkçe (Helsinki Üniversitesi, CC-BY 4.0), TranslateGemma (Google, Gemma kullanım koşulları), RapidOCR / PP-OCR (Apache 2.0), CTranslate2, Qt for Python.</p>
+  </div>
+</footer>
+
+<script>
+{
+  // Download link of the installer. Leave empty until the file is uploaded somewhere public.
+  const DL = "https://github.com/sametkahveci24-debug/ssk-subtr/releases/latest/download/SSKSubTR-Setup.exe";
+  const btn = document.getElementById("dlbtn");
+  const note = document.getElementById("dlnote");
+  if (DL) {
+    btn.href = DL;
+    document.querySelectorAll("a.dl").forEach(a => { a.href = DL; });
+    note.innerHTML = 'Tüm sürümler ve değişiklikler: <a href="https://github.com/sametkahveci24-debug/ssk-subtr/releases">GitHub sürümleri</a>.';
+  } else {
+    btn.textContent = "İndirme bağlantısı hazırlanıyor";
+    btn.setAttribute("aria-disabled", "true");
+    btn.addEventListener("click", e => e.preventDefault());
+    note.textContent = "Kurulum dosyası yakında buradan indirilebilecek.";
+  }
+
+  const shots = [
+    ["app-ceviri.jpg", "SSK SubTR Çeviri sekmesi: kaynak ve canlı çeviri, altyazı alanı ve etkinlik listesi",
+     "Çeviri sekmesi: altyazı alanını seçersin, canlı çeviriyi, gecikmeyi ve yapılanları buradan izlersin."],
+    ["app-altyazi.jpg", "SSK SubTR Altyazı sekmesi: canlı önizleme, yazı görünümü ve ekran yerleşimi ayarları",
+     "Altyazı sekmesi: yazı tipi, boyut, renkler ve katmanın yeri; değişiklikleri önizlemede hemen görürsün."],
+    ["app-saglayici.jpg", "SSK SubTR Sağlayıcı ayarları: yerel model, akıllı model, DeepSeek ve DeepL",
+     "Ayarlar → Sağlayıcı: ücretsiz akıllı modeli tek tıkla indir ya da DeepSeek/DeepL anahtarını ekle."]
+  ];
+  const tabs = [...document.querySelectorAll(".shots [role=tab]")];
+  const img = document.getElementById("shot");
+  const cap = document.getElementById("cap");
+  function show(i) {
+    tabs.forEach((t, j) => t.setAttribute("aria-selected", String(i === j)));
+    img.src = shots[i][0]; img.alt = shots[i][1]; cap.textContent = shots[i][2];
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => show(i));
+    t.addEventListener("keydown", e => {
+      if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+        const n = (i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length;
+        tabs[n].focus(); show(n);
+      }
+    });
+  });
+}
+</script>
+</body>
+</html>
