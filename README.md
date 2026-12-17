@@ -4,7 +4,7 @@
 
 Oyunlardaki İngilizce altyazıları gerçek zamanlı olarak Türkçeye çeviren Windows programı.
 
-**[⬇ En son sürümü indir](https://github.com/sametkahveci24-debug/ssk-subtr/releases/latest)**
+**[⬇ SSK SubTR’yi indir (Windows)](https://github.com/sametkahveci24-debug/ssk-subtr/releases/latest/download/SSKSubTR-Setup.exe)**
 
 - Ekrandaki altyazıyı okur (OCR, ekran kartında), Türkçesini altyazının hemen altında gösterir.
 - Çeviri bilgisayarında yapılır; internet ya da üyelik gerekmez.
@@ -13,7 +13,7 @@ Oyunlardaki İngilizce altyazıları gerçek zamanlı olarak Türkçeye çeviren
 
 ## Kurulum
 
-1. [Sürümler](https://github.com/sametkahveci24-debug/ssk-subtr/releases/latest) sayfasından `SSKSubTR-Setup-x.y.exe` dosyasını indir.
+1. [Sürümler](https://github.com/sametkahveci24-debug/ssk-subtr/releases/latest) sayfasından `SSKSubTR-Setup.exe` dosyasını indir.
 2. "Windows bilgisayarınızı korudu" uyarısı çıkarsa **Ek bilgi → Yine de çalıştır**.
 3. Kurulumu tamamla. İlk açılışta çeviri modeli bir kez iner (yaklaşık 1 GB).
 
